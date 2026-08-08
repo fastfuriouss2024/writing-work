@@ -1,6 +1,6 @@
 const config = {
   ctaUrl: "https://t.me/+k7V9kLVa9f41MGU1",
-  logoUrl: "/image.png",
+  logoUrl: "/image.jpeg",
 };
 
 document.addEventListener("DOMContentLoaded", () => {
